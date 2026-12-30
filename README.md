@@ -1,5 +1,5 @@
 # PayGuard-AI-Agent-for-Payment-Fraud-Investigation
-# PayGuard — AI Agent for Payment Fraud Investigation
+
 
 ## Project Overview
 This repository contains the core backend application, web portals, and AI investigation workflow for a cloud-based payment system using simulated (dummy) funds. Built as a solo developer project, the application processes transfers where rule-based checks flag suspicious activity, a read-only AI agent investigates the alert, and a human analyst makes the final decision. It serves as the central integration point for AWS cloud deployment, event-driven messaging, and fraud analytics.
