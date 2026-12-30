@@ -1,1 +1,23 @@
+# Maven / Java build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
 
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDEs & editors
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+
+# Logs & local data
+logs/
+*.log
